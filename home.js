@@ -3,7 +3,7 @@ import { StyleSheet, Text, View, Image, ScrollView} from 'react-native';
 export default function Home() {
   return (
     <View style={styles.container}>
-      <ScrollView contentContainerStyle={styles.scroll}> {/*v scrollable containerju uporabi stil scroll - sredinsko poravnavo*/}
+      <ScrollView contentContainerStyle={styles.scroll}>{/*v scrollable containerju uporabi stil scroll - sredinsko poravnavo*/}
 
           {/*za vir slike pogleda v main mapo, pa potem v assets itd*/}
         <Image

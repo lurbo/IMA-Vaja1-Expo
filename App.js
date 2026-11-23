@@ -12,7 +12,6 @@ export default function App() {
   return (
      
     <View style={styles.container}>
-      {/*ce je izbrana stran 1 prikazi home itd itd itd*/}
       <View style={styles.vsebina}>
       {page == 1 && <Home />} 
       {page == 2 && <More />}
@@ -25,7 +24,7 @@ export default function App() {
 
       <View style={styles.gumbi}>
 
-        <Pressable onPress={() => setPage(1)}>  {/*ko kliknes na tti text nastavi page na 1 - ti odpre tsto stran*/}
+        <Pressable onPress={() => setPage(1)}>  
           <Text>  Home  </Text>
         </Pressable>
 
