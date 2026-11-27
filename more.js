@@ -20,6 +20,29 @@ export default function More() {
 
 Dijaki imajo možnost prijave na subvencionirano prehrano. Malice – topel obrok organiziramo v času glavnega odmora v jedilnici stavbe Gaudeamus in na MIC-u. Lokacija je odvisna od dnevnega razporeda oddelka glede na urnik. Malica je organizirana v času glavnega, 45-minutnega odmora, ki je po drugi šolski uri ob 9.40, izjemoma zaradi posebnosti urnika tudi ob 10.30 ali 11.20. Na MIC-u, kjer poteka praktični pouk, pa je dolžina odmora 25 minut. {"\n"}{"\n"}{"\n"}Učbenike si lahko izposodijo v šoli iz učbeniškega sklada. 
 Pred poukom in po pouku je čas za interesne dejavnosti – krožke.</Text>
+
+    <Text style={styles.programiOpis}>
+      {"\n"}Šola: {"\n"}{"\n"}</Text>
+
+    <Image
+          source={require ("./assets/sola1.jpg")} 
+          style={styles.slika}
+        />
+
+      <Text style={styles.programiOpis}>
+      {"\n"}MIC: {"\n"}{"\n"}</Text>
+
+      <Image
+          source={require ("./assets/sola2.jpg")} 
+          style={styles.slika}
+        />
+      <Text style={styles.programiOpis}>
+      {"\n"}MIC iz ptičje perspektive: {"\n"}{"\n"}</Text>
+
+      <Image
+          source={require ("./assets/sola3.jpg")} 
+          style={styles.slika}
+        />
       
      
       </ScrollView>
@@ -76,6 +99,12 @@ const styles = StyleSheet.create({
 
   scroll: {
     alignItems: 'center',
-  }
+  },
+
+  slika: {
+    width: 400,
+    height: 200,
+    padding: 10,
+  },
 });
 

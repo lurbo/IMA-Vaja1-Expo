@@ -3,6 +3,7 @@ import { useState } from 'react';
 import Home from './home.js';
 import More from './more.js';
 import About from './about.js';
+import { Image } from 'expo-image';
 //importiramo ostale 3 strani aplikacije
 
 //glavna apk oz footer (prestavlanje strani)
@@ -24,16 +25,16 @@ export default function App() {
 
       <View style={styles.gumbi}>
 
-        <Pressable onPress={() => setPage(1)}>  
-          <Text>  Home  </Text>
+        <Pressable style={styles.gumb} onPress={() => setPage(1)}>  
+          <Text style={styles.gumbText}>Home</Text>
         </Pressable>
 
-        <Pressable onPress={() => setPage(2)}>
-          <Text>  More  </Text>
+        <Pressable style={styles.gumb} onPress={() => setPage(2)}>
+          <Text style={styles.gumbText}>More</Text>
         </Pressable>
 
-        <Pressable onPress={() => setPage(3)}>
-          <Text>  About </Text>
+        <Pressable style={styles.gumb} onPress={() => setPage(3)}>
+          <Text style={styles.gumbText}>  About </Text>
         </Pressable>
 
       </View>
@@ -61,7 +62,28 @@ const styles = StyleSheet.create({
     
      footer: {
     paddingTop: "10%",
-    fontSize: 10,
+    fontSize: 14,
+  },
+
+  gumb: {
+    width: 70,
+    height: 30,
+    backgroundColor: '#B0B0B0',
+    justifyContent: 'center',
+    marginLeft: 10,
+    marginRight: 10,
+    borderStyle: 'solid',
+    borderColor: 'black',
+    borderWidth: 1,
+    borderRadius: 10,
+    marginTop: 10,
+  },
+
+  gumbText: {
+        textAlign: 'center',
+        textTransform: 'uppercase',
+        fontSize: 15,
+        justifyContent: 'center',
   },
 });
 
